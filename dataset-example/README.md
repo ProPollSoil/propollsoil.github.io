@@ -68,9 +68,9 @@ List the files that make up this dataset
 | data.csv | data in comma separated values format |
 | data.xslx | data in a proprietary Excel format |
 
-## Data Fields
+## Data Variables
 
-For each data file, describe the data fields.
+For each data file, describe the data variables.
 
 | variable name | example value | 
 | --- | --- | 
