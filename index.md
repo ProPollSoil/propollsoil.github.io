@@ -23,12 +23,13 @@ If you are a ProPollSoil consortium member and your dataset is not listed below,
 
 ![](images/registration.svg)
 
-To register your dataset with the ProPollSoil registry, suggest to do the following:
- 
-1. Create a copy of [Astrid's dmp README.md](https://codeberg.org/ProPollSoil/registry/src/branch/main/dmp/README.md?display=source) or [Pierre's drone-bee-nest datasets README.md](https://codeberg.org/ProPollSoil/registry/src/branch/main/dmp/README.md?display=source). Alternatively, have a peek at the [example registration form](#example-registration-form) included below.
-1. Replace content with values appropriate for your datasets using a local or webbased text editor. Many text editors have support for markdown. For more information on markdown see [https://www.markdownlang.com/](https://markdownlang.com) .  
-1. Make sure that you populate the name (a short lowercase "alias" for your dataset, e.g., ```dmp``` or ```drone-bee-nest```) in addition to the associated  workpackage, task and contact information.
-1. Share your README.md by email to Jorrit, Astrid, Pierre or, if you are up for it, prepare a pull request and add the README.md to the ProPollSoil data registry at [https://codeberg.org/propollsoil/registry](https://codeberg.org/propollsoil/registry)
+To register your dataset with the ProPollSoil registry, please follow the procedure below:
+
+1. If you don't have a codeberg account, please [signup with Codeberg](https://codeberg.org/user/sign_up). [Why Codeberg?](https://codeberg.org/about). 
+1. Start the dataset registration process by opening [a new issue](https://codeberg.org/ProPollSoil/registry/issues/new?template=.github%2fISSUE_TEMPLATE%2fregister-dataset.md). This issue to prepopulated with embedded [dataset-example/README.md](https://codeberg.org/ProPollSoil/registry/raw/branch/main/dataset-example/README.md) example. Alternatively, have a peek at the [example registration form](#example-registration-form) included below.
+1. Replace content with values appropriate for your datasets using a local or webbased text editor. (!) Make sure that you populate the name (a short lowercase "alias" for your dataset, e.g., ```dmp``` or ```drone-bee-nest```) in addition to the associated  workpackage, task and contact information.
+1. After populating the data registration form, please submit your issue to share your README.md for review by the ProPollSoil registry editors. 
+1. After review, the ProPollSoil registry editors make your dataset README.md available. Please allow for some time to the editors to complete their review. 
 
 Thanks for helping to make your datasets visible so that fellow consortium members can help review, reuse your data, and share their perspectives. Their input may help prevent delays when publishing your data associated with manuscripts or data publications. 
 
@@ -36,7 +37,7 @@ Please submit your dataset README.md as soon as possible, even if your dataset i
 
 ## Questions
 
-💡 If you are stuck or have questions, please have a peek at [the data literacy workbench](https://codeberg.org/jhpoelen/data-literacy-workbench) or reach out to your colleagues that have already created README.md files. 
+💡 If you are stuck or have questions, please have a peek at [the data literacy workbench](https://codeberg.org/jhpoelen/data-literacy-workbench) or reach out to your colleagues that have already created README.md files.
 
 ## Example Registration Form
 
