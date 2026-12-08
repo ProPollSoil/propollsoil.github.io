@@ -1,0 +1,14 @@
+digraph G {
+  node [fontname = "Handlee"];
+  edge [fontname = "Handlee"];
+
+  
+  template [ label = "dataset-example/README.md\nin https://codeberg.org/propollsoil/registry" ];
+  dataset [ label = "revised README.md" ];
+  registry [ label = "your-dataset/README.md\nin https://codeberg.org/propollsoil/registry" ];
+
+  template -> dataset [ label = "(1) copy" ];
+  
+  dataset:s -> registry [ label = "(2) register" ];
+  registry -> dataset:e [ label = "(3) revise" ];
+}

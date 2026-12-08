@@ -20,13 +20,15 @@ If you are a ProPollSoil consortium member and your dataset is not listed below,
 {% endfor %}
 
 ## Register
+
+![](images/registration.svg)
+
 To register your dataset with the ProPollSoil registry, suggest to do the following:
  
-1. Create a copy of [Astrid's dmp README.md](https://codeberg.org/ProPollSoil/dataset-registry/src/branch/main/dmp/README.md?display=source) or [Pierre's drone-bee-nest datasets README.md](https://codeberg.org/ProPollSoil/dataset-registry/src/branch/main/dmp/README.md?display=source). Alternatively, have a peek at the [example registration form](#example-registration-form) included below.
+1. Create a copy of [Astrid's dmp README.md](https://codeberg.org/ProPollSoil/registry/src/branch/main/dmp/README.md?display=source) or [Pierre's drone-bee-nest datasets README.md](https://codeberg.org/ProPollSoil/registry/src/branch/main/dmp/README.md?display=source). Alternatively, have a peek at the [example registration form](#example-registration-form) included below.
 1. Replace content with values appropriate for your datasets using a local or webbased text editor. Many text editors have support for markdown. For more information on markdown see [https://www.markdownlang.com/](https://markdownlang.com) .  
 1. Make sure that you populate the name (a short lowercase "alias" for your dataset, e.g., ```dmp``` or ```drone-bee-nest```) in addition to the associated  workpackage, task and contact information.
-1. Recruit fellow consortium member as internal reviewers.
-1. Share your README.md by email to Jorrit, Astrid, Pierre or, if you are up for it, prepare a pull request and add the README.md to the ProPollSoil data registry at [https://codeberg.org/propollsoil/dataset-registry](https://codeberg.org/propollsoil/dataset-registry)
+1. Share your README.md by email to Jorrit, Astrid, Pierre or, if you are up for it, prepare a pull request and add the README.md to the ProPollSoil data registry at [https://codeberg.org/propollsoil/registry](https://codeberg.org/propollsoil/registry)
 
 Thanks for helping to make your datasets visible so that fellow consortium members can help review, reuse your data, and share their perspectives. Their input may help prevent delays when publishing your data associated with manuscripts or data publications. 
 
@@ -38,7 +40,7 @@ Please submit your dataset README.md as soon as possible, even if your dataset i
 
 ## Example Registration Form
 
-Sample extracted from Astrid's README.md on 2026-10-30 from [https://codeberg.org/ProPollSoil/dataset-registry/src/branch/main/dmp/README.md?display=source](https://codeberg.org/ProPollSoil/dataset-registry/src/branch/main/dmp/README.md?display=source).
+Sample extracted from dataset-example README.md on 2026-10-30 from [https://codeberg.org/ProPollSoil/registry/src/branch/main/dataset-example/README.md?display=source](https://codeberg.org/ProPollSoil/registry/src/branch/main/dataset-example/README.md?display=source).
 
 
 ```
