@@ -1,5 +1,5 @@
 ---
-title: Index
+title: Dataset
 ---
 
 [register](#register) / [questions](#questions)
@@ -21,7 +21,7 @@ If you are a ProPollSoil consortium member and your dataset is not listed below,
 
 ## Register
 
-![](images/registration.svg)
+![](images/registration.svg){: style="float: right" }
 
 To register your dataset with the ProPollSoil registry, please follow the procedure below:
 
