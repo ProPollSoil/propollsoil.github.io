@@ -37,6 +37,8 @@ Thanks for helping to make your datasets visible so that fellow consortium membe
 
 Please submit your dataset README.md as soon as possible, even if your dataset is still under construction. 
 
+**Note to editors and those familiar with git:** you can also register datasets by (a) syncing/forking [https://codeberg.org/propollsoil/registry](https://codeberg.org/propollsoil/registry), then (b) following examples already registered (e.g., [```dataset-example```](dataset-example)) by adding a new dataset folder with README.md. (c) Finally, create a pull request to let registry editors review your changes. 
+
 ## Questions
 
 💡 If you are stuck or have questions, please have a peek at [the data literacy workbench](https://codeberg.org/jhpoelen/data-literacy-workbench) or reach out to your colleagues that have already created README.md files.
