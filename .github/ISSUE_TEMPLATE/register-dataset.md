@@ -1,6 +1,6 @@
 ---
-name: Register New Trait Dataset
-about: Submit a new trait dataset to Open Traits Network registry for review.
+name: Register New ProPollSoil Dataset
+about: Submit a new dataset to ProPollSoil registry to be added to the ProPollsoil Registry.
 labels: "dataset review" 
 title: "Please add [name] to the ProPollSoil dataset registry"
 ---
@@ -89,4 +89,3 @@ For each data file, describe the data fields.
 | ... | ... | 
 ``` 
 
-Editors @propollsoil/editors: please see https://github.com/open-traits-network/open-traits-network.github.io/tree/master/_datasets#readme for information on registration process.

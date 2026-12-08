@@ -3,10 +3,9 @@ name: Register New Member
 about: Submit a request for new member to be added to ProPollSoil Member Registry.
 labels: "new member"
 title: "I'd like to add myself to the ProPollSoil Member Registry"
-assignees: "propollsoil/editors"
 ---
 
-Please update the template below and click "Submit" to let us know you'd like to registered with the ProPollSoil Member Registry. Please allow for some time for @propollsoil/editors to review your request.
+Please update the template below and click "Submit" to let us know you'd like to registered with the ProPollSoil Member Registry. Please allow for some time for ProPollSoil registry editors to review your request.
 
 ```
 ---
@@ -29,5 +28,3 @@ Based in the UK, Jeff has carried out field work across Europe, Africa, Asia, So
 ## contact info
 Visit [https://jeffollerton.co.uk/about/](https://jeffollerton.co.uk/about/)
 ```
-
-Editors @propollsoil/editors: please see https://github.com/propollsoil/propollsoil.github.io/tree/main/_members#readme for information on registration process.
