@@ -9,7 +9,7 @@ long: -0.9208575
 affiliation: University of Sussex
 ---
 
-Professor Jeff Ollerton is an ecologist, author and consultant with more than 35 years’ experience studying the natural world, particularly plant–pollinator interactions and their importance for biodiversity, food production and society. He has published more than 190 scientific articles and book chapters, and his research has informed national and international initiatives to conserve pollinators and pollination services.
+Professor Jeff Ollerton is an ecologist, author and consulting scientist with more than 35 years’ experience studying the natural world, particularly plant–pollinator interactions and their importance for biodiversity, food production and society. He has published more than 190 scientific articles and book chapters, and his research has informed national and international initiatives to conserve pollinators and pollination services.
 
 Jeff advises governments, local authorities, conservation organisations, funding bodies and the media on pollinators, biodiversity and environmental change. His books include Pollinators & Pollination: Nature and Society (2021) and Birds & Flowers: An Intimate 50 Million Year Relationship (2024), both published by Pelagic Publishing.
 
