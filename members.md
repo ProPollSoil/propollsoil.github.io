@@ -9,7 +9,7 @@ id: members
 
 The ProPollSoil Member Registry lists those who contribute to ProPollSoil.
 
-Would you like to become a member? Watch [Aud Halbritter](http://opentraits.org/members/aud-h-halbritter)'s [how-to-join video](https://youtu.be/bgVd-OHdZH4) and introduce yourself [here](https://github.com/prollsoil/prollsoil.github.io/issues/new?assignees=prollsoil%2Feditors&labels=new+member&template=register-member.md&title=I%27d+like+to+join+the+ProPollSoil+Member+Registry). Don't have a github account? Send an  {% include register-member-email.html -%} instead.
+Would you like to become a member? Watch [Aud Halbritter](http://opentraits.org/members/aud-h-halbritter)'s [how-to-join video](https://youtu.be/bgVd-OHdZH4) and introduce yourself [here](https://github.com/propollsoil/propollsoil.github.io/issues/new?assignees=propollsoil%2Feditors&labels=new+member&template=register-member.md&title=I%27d+like+to+join+the+ProPollSoil+Member+Registry). Don't have a github account? Send an  {% include register-member-email.html -%} instead.
 
 <div id="map-container" style="height:350px;width:550px;"></div>
 
