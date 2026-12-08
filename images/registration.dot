@@ -3,14 +3,16 @@ digraph G {
   edge [fontname = "Handlee"];
 
   
-  template [ label = "dataset registration request" ];
-  issue [ label = "edit README.md" ];
+  account [ label = "codeberg account" ];
+  issue [ label = "dataset registration form" ];
   review [ label = "request README.md review" ];
   registry [ label = "your-dataset/README.md\navailable in\nhttps://codeberg.org/propollsoil/registry" ];
 
-  template -> issue [ label = "(1) create" ];
-  
-  issue:s -> review [ label = "(2) submit for review" ];
-  review:s -> registry [ label = "(3) review" ];
-  registry -> registry [ label = "(4) revise" ];
+  account:w -> account [ label = " (1) sign-up" ];
+  account:e -> account [ label = " (2) login" ];
+  account -> issue [ label = " (3) create" ];
+  issue -> issue [label = " (4) fill-out form "];  
+  issue:s -> review [ label = " (5) submit for review" ];
+  review:s -> registry [ label = " (6) review" ];
+  registry -> registry [ label = " (7) revise" ];
 }

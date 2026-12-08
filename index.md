@@ -25,7 +25,8 @@ If you are a ProPollSoil consortium member and your dataset is not listed below,
 
 To register your dataset with the ProPollSoil registry, please follow the procedure below:
 
-1. If you don't have a codeberg account, please [signup with Codeberg](https://codeberg.org/user/sign_up). [Why Codeberg?](https://codeberg.org/about). 
+1. If you don't have a Codeberg account, please [sign-up with Codeberg](https://codeberg.org/user/sign_up). [Why Codeberg?](https://codeberg.org/about). 
+1. [Login to Codeberg](https://codeberg.org/user/login).
 1. Start the dataset registration process by opening [a new issue](https://codeberg.org/ProPollSoil/registry/issues/new?template=.github%2fISSUE_TEMPLATE%2fregister-dataset.md). This issue to prepopulated with embedded [dataset-example/README.md](https://codeberg.org/ProPollSoil/registry/raw/branch/main/dataset-example/README.md) example. Alternatively, have a peek at the [example registration form](#example-registration-form) included below.
 1. Replace content with values appropriate for your datasets using a local or webbased text editor. (!) Make sure that you populate the name (a short lowercase "alias" for your dataset, e.g., ```dmp``` or ```drone-bee-nest```) in addition to the associated  workpackage, task and contact information.
 1. After populating the data registration form, please submit your issue to share your README.md for review by the ProPollSoil registry editors. 
