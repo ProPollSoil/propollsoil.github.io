@@ -21,7 +21,7 @@ If you are a ProPollSoil consortium member and your dataset is not listed below,
 
 ## Register
 
-![](images/registration.svg){: style="float: right" }
+![](images/registration.svg){: style="width: 30em; float: right" }
 
 To register your dataset with the ProPollSoil registry, please follow the procedure below:
 
