@@ -2,6 +2,7 @@
 # id/name of your dataset
 id: dataset-example
 name: dataset-example
+layout: dataset
 # please fill out these project related fields: project, workpackage and task 
 project: propollsoil
 workpackage: WP0

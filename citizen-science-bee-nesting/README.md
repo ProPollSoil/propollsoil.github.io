@@ -2,6 +2,7 @@
 # id/name of your dataset
 id: citizen-science-ground-nesting-bee-records
 name: citizen-science-ground-nesting-bee-records
+layout: dataset
 # please fill out these project related fields: project, workpackage and task 
 project: propollsoil
 workpackage: WP2

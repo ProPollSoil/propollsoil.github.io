@@ -9,7 +9,7 @@ id: members
 
 The ProPollSoil Member Registry lists those who contribute to ProPollSoil.
 
-Would you like to become a member? Watch [Aud Halbritter](http://opentraits.org/members/aud-h-halbritter)'s [how-to-join video](https://youtu.be/bgVd-OHdZH4) and introduce yourself [here](https://github.com/propollsoil/propollsoil.github.io/issues/new?assignees=propollsoil%2Feditors&labels=new+member&template=register-member.md&title=I%27d+like+to+join+the+ProPollSoil+Member+Registry). Don't have a github account? Send an  {% include register-member-email.html -%} instead.
+Would you like to become a member? Please register yourself [here](https://codeberg.org/ProPollSoil/registry/issues/new?template=.github%2fISSUE_TEMPLATE%2fregister-member.md). Don't have a Codeberg account? Please signup to [Codeberg](https://codeberg.org/user/sign_up) or send an  {% include register-member-email.html -%} instead.
 
 <div id="map-container" style="height:350px;width:550px;"></div>
 
@@ -52,4 +52,4 @@ map.addLayer(featureGroup);
 |[{{ member.given-names }} {{ member.family-names }}]({{ member.id }}) [{{ member.email }}](mailto:{{ member.email }}) | {{ member.work-package }} |{{ member.affiliation | strip_newlines }} |
 {%- endfor %}
 
-[<a href="https://github.com/propollsoil/propollsoil.github.io/tree/main/_members">source profiles</a>]
+[<a href="https://codeberg.org/ProPollSoil/registry/src/branch/main/_members">source profiles</a>]

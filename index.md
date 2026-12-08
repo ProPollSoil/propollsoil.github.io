@@ -1,5 +1,6 @@
 ---
-title: Dataset
+title: Datasets
+layout: page
 ---
 
 [register](#register) / [questions](#questions)
