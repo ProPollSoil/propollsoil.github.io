@@ -81,4 +81,3 @@ For each data file, describe the data variables.
 | variableName1 | value1  | 
 | variableName2 | value2 |
 | ... | ... |
-```

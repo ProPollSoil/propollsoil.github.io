@@ -50,13 +50,17 @@ Sample extracted from dataset-example README.md on 2026-10-30 from [https://code
 
 ```
 ---
-# id/name of your dataset
+# short id/name of your dataset
 id: dataset-example
 name: dataset-example
+layout: dataset
 # please fill out these project related fields: project, workpackage and task 
 project: propollsoil
 workpackage: WP0
 task: T0.0
+# ask one or more colleagues to review your dataset (unsure who to ask?
+# contact your task leader or supervisor). Reviewers need no particular data
+# training or subject expertise.
 reviewers:
   - family-names: "Nomen"
     given-names: "Nescio"
@@ -70,7 +74,7 @@ message: >- # this means that newlines are ignored until version: .
     should be available somewhere in December 2035. However, the methods and
     structure of the data is known and described here. 
 
-version: 1.5 
+version: 1.0
 # who to contact to learn more about the dataset
 contact:
   - family-names: "Nomen"
@@ -96,7 +100,7 @@ keywords:
   - Some keyword
   - Horizon Europe
   - ProPollSoil
-# select an open license CC-BY-4.0 or CC0-1.0 by commenting or uncommenting the entry below
+# select an open license CC-BY-4.0 or CC0-1.0 by commenting or uncommenting (adding or removing the # symbol) the entry below
 #license: CC-BY-4.0
 license: CC0-1.0
 # For other license types, please contact your work package leader or data management board members.
@@ -126,4 +130,6 @@ For each data file, describe the data variables.
 | variable name | example value | 
 | --- | --- | 
 | variableName1 | value1  | 
-``` 
+| variableName2 | value2 |
+| ... | ... |
+```
