@@ -11,6 +11,7 @@ Please fill out the template below and click "submit" to register a dataset to t
 # short id/name of your dataset
 id: dataset-example
 name: dataset-example
+layout: dataset
 # please fill out these project related fields: project, workpackage and task 
 project: propollsoil
 workpackage: WP0
@@ -31,7 +32,7 @@ message: >- # this means that newlines are ignored until version: .
     should be available somewhere in December 2035. However, the methods and
     structure of the data is known and described here. 
 
-version: 1.0 
+version: 1.0
 # who to contact to learn more about the dataset
 contact:
   - family-names: "Nomen"
@@ -50,7 +51,7 @@ authors:
     orcid: "https://orcid.org/0000-000X-XXXX-XXXX"
 abstract: >- # this means that newlines are ignored until keywords: four leading whitespaces 
     This is a summary of the datasets that should give somewhat informed 
-  people an idea of content of this dataset and methods used.
+    people an idea of content of this dataset and methods used.
    
 # keywords aid in finding this dataset
 keywords:
@@ -80,9 +81,9 @@ List the files that make up this dataset
 | data.csv | data in comma separated values format |
 | data.xslx | data in a proprietary Excel format |
 
-## Data Fields
+## Data Variables
 
-For each data file, describe the data fields.
+For each data file, describe the data variables.
 
 | variable name | example value | 
 | --- | --- | 
