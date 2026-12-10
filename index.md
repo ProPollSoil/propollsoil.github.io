@@ -50,9 +50,8 @@ Sample extracted from dataset-example README.md on 2026-10-30 from [https://code
 
 ```
 ---
-# (mandatory) short id/name of your dataset: all lowercase with hyphen ("-") if needed 
+# (mandatory) short id of your dataset: all lowercase with hyphen ("-") if needed 
 id: dataset-example
-name: dataset-example
 # (mandatory) full dataset title: Capital case; length similar to journal article title
 title: Dataset Example Title
 # dataset version
