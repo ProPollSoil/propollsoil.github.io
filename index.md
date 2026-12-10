@@ -24,16 +24,16 @@ If you are a ProPollSoil consortium member and your dataset is not listed below,
 
 ![](images/registration.svg){: style="width: 30em; float: right" }
 
-To register your dataset with the ProPollSoil registry, please follow the procedure below:
+To register your dataset with the internal ProPollSoil registry, please follow the procedure below:
 
 1. If you don't have a Codeberg account, please [sign-up with Codeberg](https://codeberg.org/user/sign_up). [Why Codeberg?](https://codeberg.org/about). 
 1. [Login to Codeberg](https://codeberg.org/user/login).
 1. Start the dataset registration process by opening [a new issue](https://codeberg.org/ProPollSoil/registry/issues/new?template=.github%2fISSUE_TEMPLATE%2fregister-dataset.md). This issue to pre-filled with embedded [dataset-example/README.md](https://codeberg.org/ProPollSoil/registry/raw/branch/main/dataset-example/README.md) example. Alternatively, have a peek at the [example registration form](#example-registration-form) included below.
-1. Replace content with values appropriate for your datasets using a local or webbased text editor. (!) Make sure that you populate the name (a short lowercase "alias" for your dataset, e.g., ```dmp``` or ```drone-bee-nest```) in addition to the associated  workpackage, task and contact information.
+1. Replace content with values appropriate for your datasets using a local or webbased text editor. (!) **Make sure that you populate the name (a short lowercase "alias" for your dataset, e.g., ```dmp``` or ```drone-bee-nest```) in addition to the associated  workpackage, task and contact information**.
 1. After populating the data registration form, please submit your issue to share your README.md for review by the ProPollSoil registry editors. 
-1. After review, the ProPollSoil registry editors make your dataset README.md available. Please allow for some time to the editors to complete their review. 
+1. After review, the ProPollSoil registry editors make your dataset README.md available for the ProPollSoil consortium. Please allow for some time to the editors to complete their review. 
 
-Thanks for helping to make your datasets visible so that fellow consortium members can help review, reuse your data, and share their perspectives. Their input may help prevent delays when publishing your data associated with manuscripts or data publications. 
+Thanks for helping to make your datasets and associated metadata visible so that fellow consortium members can help review, reuse your data, and share their perspectives. Their input may help prevent delays when publishing your data associated with manuscripts or data publications. 
 
 Please submit your dataset README.md as soon as possible, even if your dataset is still under construction. 
 
@@ -41,7 +41,7 @@ Please submit your dataset README.md as soon as possible, even if your dataset i
 
 ## Questions
 
-💡 If you are stuck or have questions, please have a peek at [the data literacy workbench](https://codeberg.org/jhpoelen/data-literacy-workbench) or reach out to your colleagues that have already created README.md files.
+💡 If you are stuck or have questions, please have a peek at [the data literacy workbench](https://codeberg.org/jhpoelen/data-literacy-workbench) or reach out to your colleagues that have already created README.md files. Otherwise, please feel free to contact [jhpoelen+propollsoil@jhpoelen.nl](mailto:jhpoelen+propollsoil@jhpoelen.nl).
 
 ## Example Registration Form
 
@@ -50,38 +50,35 @@ Sample extracted from dataset-example README.md on 2026-10-30 from [https://code
 
 ```
 ---
-# short id/name of your dataset
+# (mandatory) short id/name of your dataset: all lowercase with hyphen ("-") if needed 
 id: dataset-example
 name: dataset-example
+# (mandatory) full dataset title: Capital case; length similar to journal article title
+title: Dataset Example Title
+# dataset version
+version: 1.0
+# (mandatory) layout is used to internal purposes, please keep.
 layout: dataset
-# please fill out these project related fields: project, workpackage and task 
+# please fill out these mandatory project related fields: project, workpackage and task 
 project: propollsoil
 workpackage: WP0
 task: T0.0
-# ask one or more colleagues to review your dataset (unsure who to ask?
-# contact your task leader or supervisor). Reviewers need no particular data
-# training or subject expertise.
-reviewers:
-  - family-names: "Nomen"
-    given-names: "Nescio"
-    affiliation: "Some Institution"
-    orcid: "https://orcid.org/0000-000X-XXXX-XXXX"
-title: Dataset Example Title
 
+# (mandatory) a message describing the current status of this dataset
 message: >- # this means that newlines are ignored until version: . 
     Replace this text with a status update for your dataset.
     For instance, you can mention that the dataset is being compiled and
     should be available somewhere in December 2035. However, the methods and
     structure of the data is known and described here. 
 
-version: 1.0
-# who to contact to learn more about the dataset
+# (mandatory) who to contact to learn more about the dataset
 contact:
   - family-names: "Nomen"
     given-names: "Nescio"
     affiliation: "Some Institution"
     orcid: "https://orcid.org/0000-000X-XXXX-XXXX"
     email: nomen.nescio@example.org
+# (mandatory) list of all contributors of this dataset
 authors:
   - family-names: "Nomen"
     given-names: "Nescio"
@@ -91,23 +88,34 @@ authors:
     given-names: "Nescio"
     affiliation: "Some Institution"
     orcid: "https://orcid.org/0000-000X-XXXX-XXXX"
+
+# (mandatory) short description of the dataset, similar to an article abstract
 abstract: >- # this means that newlines are ignored until keywords: four leading whitespaces 
     This is a summary of the datasets that should give somewhat informed 
     people an idea of content of this dataset and methods used.
+
+# ask one or more colleagues to review your dataset (unsure who to ask?
+# contact your task leader or supervisor). Reviewers need no particular data
+# training or subject expertise.
+reviewers:
+  - family-names: "Nomen"
+    given-names: "Nescio"
+    affiliation: "Some Institution"
+    orcid: "https://orcid.org/0000-000X-XXXX-XXXX"
    
 # keywords aid in finding this dataset
 keywords:
   - Some keyword
   - Horizon Europe
   - ProPollSoil
-# select an open license CC-BY-4.0 or CC0-1.0 by commenting or uncommenting (adding or removing the # symbol) the entry below
+# (mandatory) select an open license CC-BY-4.0 or CC0-1.0 by commenting or uncommenting (adding or removing the # symbol) the entry below
 #license: CC-BY-4.0
 license: CC0-1.0
 # For other license types, please contact your work package leader or data management board members.
 ### The "---" below mark the end of the machine readable front matter part of this file.   
 ---
 
-# My Dataset Name
+# Dataset Description
 
 You can write anything here to help provide more context for your dataset. Much like what you would find in a datapaper. For example, see [https://datadryad.org/dataset/doi:10.5061/dryad.zcrjdfnmw#readme](https://datadryad.org/dataset/doi:10.5061/dryad.zcrjdfnmw#readme) or [https://doi.org/10.5061/dryad.zcrjdfnmw](https://doi.org/10.5061/dryad.zcrjdfnmw).
 
