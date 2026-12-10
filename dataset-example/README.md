@@ -1,5 +1,5 @@
 ---
-# (mandatory) short id of your dataset: all lowercase with hyphen ("-") if needed 
+# (mandatory) id of your dataset: all lowercase with hyphen ("-") if needed 
 id: dataset-example
 # (mandatory) full dataset title: Capital case; length similar to journal article title
 title: Dataset Example Title
@@ -7,7 +7,7 @@ title: Dataset Example Title
 version: 1.0
 # (mandatory) layout is used to internal purposes, please keep.
 layout: dataset
-# please fill out these mandatory project related fields: project, workpackage and task 
+# (mandatory) project related fields: project, workpackage and task 
 project: propollsoil
 workpackage: WP0
 task: T0.0
