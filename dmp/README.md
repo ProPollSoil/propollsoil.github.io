@@ -33,7 +33,6 @@ layout: dataset
 # Start of custom ProPollSoil metadata fields
 #  
 id: dmp
-name: dmp
 # please fill out these project related fields: project, workpackage and task 
 project: propollsoil
 workpackage: WP1

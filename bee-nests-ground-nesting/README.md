@@ -1,7 +1,6 @@
 ---
 # id/name of your dataset
 id: bee-nests-ground-nesting
-name: bee-nests-ground-nesting
 layout: dataset
 # please fill out these project related fields: project, workpackage and task 
 project: propollsoil

@@ -1,6 +1,5 @@
 ---
 id: drone-bee-nest
-name: drone-bee-nest
 layout: dataset
 title: Drone Footage of Bee Nests 
 workpackage: WP3
