@@ -162,8 +162,8 @@ List the files that make up this dataset
 
 | name | description | 
 | --- | --- |
-| [README.md](./../dmp/README.md) | this file |
-| [dmp.pdf](./../dmp/dmp.pdf) | a copy of the data management plan |
+| README.md | this file |
+| [dmp.pdf](/dmp/dmp.pdf) | a copy of the data management plan |
 
 
 ## 1. Short description
