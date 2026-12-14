@@ -6,6 +6,8 @@ layout: default
   <header class="post-header">
     <h1 class="post-title">Member: {{ page.name | escape }}</h1>
     [<a href="https://codeberg.org/ProPollSoil/registry/_edit/main/_members/{{ page.id | split: "/" | last }}.md" target="_blank">Edit</a>]
+    [<a href="https://codeberg.org/ProPollSoil/registry/raw/branch/main/_members/{{ page.id | split: "/" | last }}.md" target="_blank">Details</a>]
+    [<a href="https://codeberg.org/ProPollSoil/registry/issues/new?template=.github%2fISSUE_TEMPLATE%2fquestions-and-suggestions.md" target="_blank">Discuss</a>]
   </header>
 
   <div class="post-content">
