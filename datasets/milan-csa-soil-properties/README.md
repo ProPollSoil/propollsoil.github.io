@@ -110,6 +110,7 @@ limitations arising from the algebraic and compositional dependence of variables
 | --- | --- |
 | README.md | Metadata and description of the submission. |
 | ProPollSoil_Milan_CSA_Report_integrated.docx | Integrated scientific report containing sample-level summary tables, results, figures, statistical analysis, discussion and modelling recommendations. |
+| Soil_additional_data.xlsx | the source of the linked site metadata as referenced in the integrated scientific report |
 
 The report references `Soil_additional_data.xlsx` as the source of the linked
 site metadata. The workbook and any underlying laboratory data files are not
