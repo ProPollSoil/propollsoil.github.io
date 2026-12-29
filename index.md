@@ -9,7 +9,7 @@ layout: page
 
 This ProPollSoil registry aims to facilitate review and reuse of ProPollSoil associated datasets and documents.  
 
-If you are a ProPollSoil consortium member and your dataset is not listed below, please [register your dataset](#register). 
+If you are a ProPollSoil consortium member and your dataset is not listed below, please [register your dataset](#register). If your dataset is register, please consider organizing dataset review meetings sessions inspired by the [review checklist](#review). 
 
 [datasets.json](datasets.json)
 
@@ -38,6 +38,25 @@ Thanks for helping to make your datasets and associated metadata visible so that
 Please submit your dataset README.md as soon as possible, even if your dataset is still under construction. 
 
 **Note to editors and those familiar with git:** you can also register datasets by (a) syncing/forking [https://codeberg.org/propollsoil/registry](https://codeberg.org/propollsoil/registry), then (b) following examples already registered (e.g., [```dataset-example```](dataset-example)) by adding a new dataset folder with README.md. (c) Finally, create a pull request to let registry editors review your changes. 
+
+## Review
+Peer review is a scholarly practice to help communicate and improve scholarly works. Traditionally, manuscript are peer-reviewed on submission to some journal to assess the suitability, novelty and quality of the work. Now the barriers to sharing and reusing scientific data at scale are lowered by technological advancements like the internet and availability of (relatively) cheap compute and storage resource, peer-review of scientific data is increasingly important to make sure scientific data is suited for reuse. After all, data review is often the first time a dataset is re-used by someone other than the dataset authors. 
+
+In short, we recommend to review your dataset early and often to help facilitate creation of re-usable datasets. Please consider the checklist below to help organize these review sessions. 
+
+### Checklist for Reviewing Datasets
+
+ 1. for dataset author create/ select a README.md file to provide metadata for a particular dataset (one dataset will have a separate README.md)
+ 1. dataset author reaches out to one or more colleagues and ask them whether they'd be wiling to be a reviewer. If you don't know who to ask, please contact your task leader or supervisor. The reviewer does not need specific training for data and does not need to be a specialist per se on the data under review. we are trying to do cross-disciplinary reviews as well as in-depth reviews. 
+ 1. dataset authors sends the README.md to and associated data to the dataset reviewers. The data associated with the README.md is either shared privately via email or file sharing service like https://send.tresorit.com . 
+ 1. data reviewer inspects README.md, and confirms the dataset is registered in the ProPollSoil data registry. Also, the reviewer makes sure that the following items are filled out: reviewer, point-of-contact for dataset, list of authors, title, short title, id/name, a list of the data files under review and instructions/information on how to retrieve them, Also, the reviewer confirms that the data files are available and asks any clarifying questions to help interpret the data files.  
+ 1. data reviewer share initial notes on README.md  and associated files by email
+ 1. author(s) and reviewer(s) set a date for a review by video call or in-person, whatever is most practical
+ 1. keep data reviews are short ideally less than 30 minutes
+ 1. record meeting notes and determine action items
+
+
+Data review is 
 
 ## Questions
 
