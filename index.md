@@ -11,6 +11,8 @@ This ProPollSoil registry aims to facilitate review and reuse of ProPollSoil ass
 
 If you are a ProPollSoil consortium member and your dataset is not listed below, please [register your dataset](#register). If your dataset is register, please consider organizing dataset review meetings sessions inspired by the [review checklist](#review). 
 
+This registry and associated materials are the result of a group discussions in context of [data management practices](datasets/dmp) as well as the [data literacy workshop](https://codeberg.org/jhpoelen/data-literacy-workbench). 
+
 [datasets.json](datasets.json)
 
 | task | name | authors | title | reviewer | message |
@@ -42,7 +44,7 @@ Please submit your dataset README.md as soon as possible, even if your dataset i
 ## Review
 Peer review is a scholarly practice to help communicate and improve scholarly works. Traditionally, manuscript are peer-reviewed on submission to some journal to assess the suitability, novelty and quality of the work. Now the barriers to sharing and reusing scientific data at scale are lowered by technological advancements like the internet and availability of (relatively) cheap compute and storage resource, peer-review of scientific data is increasingly important to make sure scientific data is suited for reuse. After all, data review is often the first time a dataset is re-used by someone other than the dataset authors. 
 
-In short, we recommend to review your dataset early and often to help facilitate creation of re-usable datasets. Please consider the checklist below to help organize these review sessions. 
+In short, **reviewing your dataset early (and often) facilitates creation of re-usable datasets. Please consider the checklist below to help organize these review sessions.** 
 
 ### Checklist for Reviewing Datasets
 
@@ -55,8 +57,7 @@ In short, we recommend to review your dataset early and often to help facilitate
  1. keep data reviews are short ideally less than 30 minutes
  1. record meeting notes and determine action items
 
-
-Data review is 
+Ideally, a data review benefits both the author and the reviewer: the author gets a fresh perspective on their work and the reviewer is informed about the methods used by the author in their attempt to publish a reusable dataset.
 
 ## Questions
 
